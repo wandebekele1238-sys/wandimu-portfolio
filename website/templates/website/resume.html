@@ -1,0 +1,82 @@
+{% extends 'website/base.html' %}
+
+
+{% block title %}
+Resume
+{% endblock %}
+
+
+
+{% block content %}
+
+
+<div class="container py-5">
+
+
+<h1 class="text-center mb-5">
+My Resume
+</h1>
+
+
+{% if resume %}
+
+
+<h3>
+{{ resume.title }}
+</h3>
+
+
+<h4 class="mt-4">
+Education
+</h4>
+
+<p>
+{{ resume.education }}
+</p>
+
+
+
+<h4>
+Experience
+</h4>
+
+<p>
+{{ resume.experience }}
+</p>
+
+
+
+<h4>
+Certifications
+</h4>
+
+<p>
+{{ resume.certifications }}
+</p>
+
+
+
+<a href="{{ resume.cv_file.url }}"
+class="btn btn-primary btn-lg"
+download>
+
+Download My CV
+
+</a>
+
+
+{% else %}
+
+<h3>
+Resume not uploaded yet.
+</h3>
+
+
+{% endif %}
+
+
+
+</div>
+
+
+{% endblock %}

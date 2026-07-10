@@ -1,0 +1,74 @@
+{% extends 'website/base.html' %}
+
+
+{% block title %}
+Skills
+{% endblock %}
+
+
+{% block content %}
+
+
+<div class="container py-5">
+
+
+<h1 class="text-center mb-5">
+My Skills
+</h1>
+
+
+<div class="row">
+
+
+{% for skill in skills %}
+
+
+<div class="col-md-6 mb-4">
+
+
+<div class="card shadow p-4">
+
+
+<h4>
+
+<i class="bi {{ skill.icon }}"></i>
+
+{{ skill.name }}
+
+<span class="float-end">
+{{ skill.percentage }}%
+</span>
+
+</h4>
+
+
+<div class="progress">
+
+
+<div 
+class="progress-bar bg-primary"
+style="width:{{ skill.percentage }}%"
+>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+{% endfor %}
+
+
+</div>
+
+
+</div>
+
+
+{% endblock %}

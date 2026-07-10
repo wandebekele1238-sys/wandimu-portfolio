@@ -1,0 +1,80 @@
+{% extends 'website/base.html' %}
+
+{% block title %}
+About Me
+{% endblock %}
+
+
+{% block content %}
+
+<div class="container py-5">
+
+<div class="row align-items-center">
+
+
+<div class="col-md-5 text-center">
+
+<img 
+src="{{ about.profile_image.url }}"
+class="rounded-circle shadow"
+width="300"
+height="300">
+
+</div>
+
+
+<div class="col-md-7">
+
+<h1>
+{{ about.name }}
+</h1>
+
+
+<p class="lead">
+{{ about.bio }}
+</p>
+
+
+<h4>
+Education
+</h4>
+
+<p>
+{{ about.education }}
+</p>
+
+
+<h4>
+Experience
+</h4>
+
+<p>
+{{ about.experience }}
+</p>
+
+
+<p>
+<i class="bi bi-envelope"></i>
+{{ about.email }}
+</p>
+
+
+<p>
+<i class="bi bi-telephone"></i>
+{{ about.phone }}
+</p>
+
+
+<p>
+<i class="bi bi-geo-alt"></i>
+{{ about.location }}
+</p>
+
+
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}

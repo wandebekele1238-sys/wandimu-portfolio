@@ -1,0 +1,480 @@
+{% extends 'website/base.html' %}
+
+{% load static %}
+
+
+{% block title %}
+Wandimu Bekele | Python Django Full Stack Developer
+{% endblock %}
+
+
+
+{% block content %}
+
+
+<!-- HERO SECTION -->
+
+<section class="hero-section">
+
+
+<div class="container">
+
+
+<div class="row align-items-center min-vh-100">
+
+
+<!-- LEFT SIDE -->
+
+<div class="col-lg-7">
+
+
+<p class="hero-small">
+Hello, I'm
+</p>
+
+
+
+<h1 class="hero-title">
+
+Wandimu Bekele
+
+</h1>
+
+
+
+<h2 class="hero-role">
+
+Python Django 
+<span>
+Full Stack Developer
+</span>
+
+</h2>
+
+
+
+<p class="hero-description">
+
+I build secure, scalable and modern web applications
+using Python, Django, PostgreSQL and modern frontend technologies.
+
+I specialize in business systems, HR management,
+attendance systems and enterprise solutions.
+
+</p>
+
+
+
+
+<div class="hero-buttons">
+
+
+<a href="/projects/"
+class="btn btn-primary btn-lg me-3">
+
+View My Projects
+
+</a>
+
+
+
+<a href="/resume/"
+class="btn btn-outline-dark btn-lg">
+
+Download Resume
+
+</a>
+
+
+</div>
+
+
+
+
+<div class="social-links mt-4">
+
+
+<a href="https://github.com/YOUR_USERNAME"
+target="_blank"
+class="social">
+
+<i class="fab fa-github"></i>
+GitHub
+
+</a>
+
+
+
+<a href="https://linkedin.com/in/YOUR_USERNAME"
+target="_blank"
+class="social">
+
+<i class="fab fa-linkedin"></i>
+LinkedIn
+
+</a>
+
+
+
+<a href="mailto:wandebekele1238@gmail.com"
+class="social">
+
+Email
+
+</a>
+
+
+</div>
+
+
+<a href="#" class="social">
+GitHub
+</a>
+
+
+<a href="#" class="social">
+LinkedIn
+</a>
+
+
+<a href="#" class="social">
+Email
+</a>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<!-- RIGHT SIDE IMAGE -->
+
+
+<div class="col-lg-5 text-center">
+
+
+<div class="profile-container">
+
+
+<img src="{% static 'images/profile.jpg' %}"
+class="hero-image"
+alt="Wandimu Bekele">
+
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- QUICK SKILLS -->
+
+
+<section class="skills-preview py-5">
+
+
+<div class="container">
+
+
+<h2 class="text-center mb-5">
+
+Technical Skills
+
+</h2>
+
+
+
+<div class="row text-center">
+
+
+<div class="col-md-3">
+
+<div class="skill-card">
+
+🐍
+
+<h5>
+Python
+</h5>
+
+</div>
+
+</div>
+
+
+
+<div class="col-md-3">
+
+<div class="skill-card">
+
+⚙️
+
+<h5>
+Django
+</h5>
+
+</div>
+
+</div>
+
+
+
+<div class="col-md-3">
+
+<div class="skill-card">
+
+🗄️
+
+<h5>
+PostgreSQL
+</h5>
+
+</div>
+
+</div>
+
+
+
+<div class="col-md-3">
+
+<div class="skill-card">
+
+⚛️
+
+<h5>
+React
+</h5>
+
+</div>
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+<!-- PROJECT SHOWCASE -->
+
+
+<section class="projects-preview py-5">
+
+
+<div class="container">
+
+
+<h2 class="text-center mb-5">
+
+Featured Projects
+
+</h2>
+
+
+
+<div class="row">
+
+
+<div class="col-md-4">
+
+
+<div class="project-card">
+
+
+<h4>
+HR Management System
+</h4>
+
+
+<p>
+
+Employee management,
+attendance tracking and reporting system.
+
+</p>
+
+
+<span>
+Django | PostgreSQL
+</span>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="col-md-4">
+
+
+<div class="project-card">
+
+
+<h4>
+Fingerprint Attendance System
+</h4>
+
+
+<p>
+
+Biometric attendance solution
+with HR dashboard.
+
+</p>
+
+
+<span>
+Python | Django
+</span>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="col-md-4">
+
+
+<div class="project-card">
+
+
+<h4>
+Insurance Document System
+</h4>
+
+
+<p>
+
+Secure corporate document
+management platform.
+
+</p>
+
+
+<span>
+Django | Security
+</span>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+{% endblock %}
+<!-- COUNTERS SECTION -->
+
+<section class="counter-section py-5">
+
+
+<div class="container">
+
+
+<div class="row text-center">
+
+
+<div class="col-md-3">
+
+<h2 class="counter"
+data-target="5">
+0
+</h2>
+
+<p>
+Projects Completed
+</p>
+
+</div>
+
+
+
+<div class="col-md-3">
+
+<h2 class="counter"
+data-target="3">
+0
+</h2>
+
+<p>
+Years Experience
+</p>
+
+</div>
+
+
+
+<div class="col-md-3">
+
+<h2 class="counter"
+data-target="10">
+0
+</h2>
+
+<p>
+Technologies
+</p>
+
+</div>
+
+
+
+<div class="col-md-3">
+
+<h2 class="counter"
+data-target="100">
+0
+</h2>
+
+<p>
+Commitment %
+</p>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</section>
